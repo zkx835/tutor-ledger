@@ -1,12 +1,18 @@
 # Tutor Ledger · 学习记录工具
 
+**[▶ 试用复习清单 · Try a review ↗](https://zkx835.github.io/tutor-ledger/)**
+
+选择知识点并按 0 到 5 分自评，观察下次复习日期。网页只演示复习调度，示例数据仅在当前标签页保留。
+
+Rate your recall and see the next review date. This tab-scoped demo focuses on the review scheduler. The full record tools run locally.
+
 Track mastery, mistakes and spaced review across tutoring sessions with a local CLI and HTML dashboard.
 
 一次辅导结束后，怎样区分“已经讲过”和“能独立做对”？这个从 AI Tutor OS 提取的记录层分开保存进度、掌握证据、错题和复习日期。
 
 ![Tutor Ledger · 学习记录工具 · local preview](docs/preview.png)
 
-## 快速体验 / Quick start
+## 本地运行 / Run locally
 
 Python 3.10+ · standard library · local JSON
 
